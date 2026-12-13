@@ -1,6 +1,6 @@
 # Provenance and licenses of bundled pattern files
 
-The Python code in this repository is MIT-licensed (see `/LICENSE`). The
+The Python code in this repository is Apache-2.0 licensed (see `/LICENSE`). The
 pattern files under `pharmprof/pattern_data/` are third-party scientific
 data redistributed under their own terms. Each TSV starts with a comment
 header that repeats the license and citation.
