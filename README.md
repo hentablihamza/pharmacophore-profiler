@@ -63,7 +63,7 @@ Worked examples that reproduce these numbers are in `notebooks/`.
 
 ## Bundled patterns and licensing
 
-The code is MIT (see [`LICENSE`](LICENSE)). Bundled SMARTS files keep their original licenses and citations; details are in [`pharmprof/pattern_data/NOTICE.md`](pharmprof/pattern_data/NOTICE.md).
+The code is Apache-2.0 (see [`LICENSE`](LICENSE)). Bundled SMARTS files keep their original licenses and citations; details are in [`pharmprof/pattern_data/NOTICE.md`](pharmprof/pattern_data/NOTICE.md).
 
 | Set | N | License | Source |
 |---|---:|---|---|
